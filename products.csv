@@ -1,0 +1,61 @@
+product_id,product_name,category,brand,cost_price,selling_price
+101,Wireless Earbuds,Electronics,TechNova,1184.72,1499.00
+102,Bluetooth Speaker,electronics,PixelPro,1868.91,2499.00
+103,Smart Watch,Electronics,TechNova,3182.51,3999.00
+104,Power Bank 20000mAh,Electronics,SoundMax,1505.71,1999.00
+105,Gaming Mouse,Electronics,VoltEdge,997.28,1299.00
+106,Mechanical Keyboard,Electronics,SoundMax,2767.87,3499.00
+107,4K Action Camera,Electronics,PixelPro,4570.38,5999.00
+108,Smartphone 5G,Electronics,VoltEdge,15043.94,18999.00
+109,Laptop 14 inch,Electronics,PixelPro,32609.47,42999.00
+110,LED Monitor 24 inch,Electronics,SoundMax,6983.49,8999.00
+111,Mens Cotton T-Shirt,Fashion,Threadly,272.95,599.00
+112,Womens Kurti,Fashion,Threadly,455.76,899.00
+113,Denim Jeans,Fashion,UrbanWear,840.09,1799.00
+114,Running Shoes,Fashion,UrbanWear,1575.96,2999.00
+115,Leather Wallet,Fashion,Desi Loom,383.05,799.00
+116,Winter Jacket,Fashion,UrbanWear,1666.75,3499.00
+117,Silk Saree,Fashion,Threadly,2413.05,4999.00
+118,Sports Sandals,Fashion,UrbanWear,520.26,999.00
+119,Formal Shirt,Fashion,Threadly,724.06,1499.00
+120,Handbag,Fashion,StyleKart,1261.16,2499.00
+121,Non-stick Cookware Set,Home & Kitchen,CozyNest,1635.35,2499.00
+122,Mixer Grinder,Home & Kitchen,HomeEase,2060.85,3299.00
+123,Air Fryer,HOME & KITCHEN,HomeEase,3801.34,5999.00
+124,Bed Sheet Set,Home & Kitchen,HomeEase,871.35,1299.00
+125,Steel Water Bottle,home & kitchen,HomeEase,312.57,499.00
+126,LED Desk Lamp,Home & Kitchen,HomeEase,573.38,899.00
+127,Vacuum Flask,Home & Kitchen,HomeEase,551.85,799.00
+128,Dinner Set 24pc,Home & Kitchen,KitchenPro,1928.97,2999.00
+129,Electric Kettle,Home & Kitchen,KitchenPro,792.28,1199.00
+130,Wall Clock,Home & Kitchen,CozyNest,441.42,699.00
+131,Vitamin C Serum,Beauty,GlowUp,306.01,699.00
+132,Matte Lipstick,Beauty,GlowUp,245.79,499.00
+133,Sunscreen SPF 50,Beauty,Aura,254.58,599.00
+134,Ayurvedic Hair Oil,Beauty,PureLeaf,171.31,349.00
+135,Face Wash,Beauty,PureLeaf,141.26,299.00
+136,Perfume 100ml,beauty,Aura,654.56,1499.00
+137,Beard Trimmer,Beauty,Aura,783.38,1799.00
+138,Moisturiser,Beauty ,PureLeaf,205.72,449.00
+139,Kajal Pack,Beauty,GlowUp,91.98,199.00
+140,Shampoo 650ml,Beauty,PureLeaf,223.36,549.00
+141,Yoga Mat,sports,ActiveX,482.33,799.00
+142,Dumbbell Set 10kg,Sports,ProPlay,1244.63,1999.00
+143,Cricket Bat,Sports,ActiveX,1687.66,2499.00
+144,Badminton Racket,SPORTS,ActiveX,866.62,1299.00
+145,Football Size 5,Sports,ProPlay,580.22,899.00
+146,Resistance Bands,sports,ProPlay,320.11,499.00
+147,Skipping Rope,Sports,ProPlay,152.33,249.00
+148,Fitness Tracker Band,Sports,FitZone,1335.31,1999.00
+149,Gym Gloves,Sports,ActiveX,251.47,399.00
+150,Cycling Helmet,Sports,FitZone,919.89,1499.00
+151,Data Analytics Handbook,Books,LearnHub,416.55,599.00
+152,Python for Beginners,books,PageTurn,335.01,449.00
+153,SQL Made Simple,Books,LearnHub,282.72,399.00
+154,UPSC Prep Guide,Books,LearnHub,481.90,699.00
+155,Kids Story Collection,Books,LearnHub,223.86,299.00
+156,Self Growth Journal,Books,LearnHub,180.46,249.00
+157,Indian Cookbook,Books,PageTurn,341.09,499.00
+158,Maths Practice Workbook,books,PageTurn,135.72,199.00
+159,Business Basics Guide,Books,LearnHub,396.75,549.00
+160,English Grammar Book,Books,LearnHub,205.69,299.00
